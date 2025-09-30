@@ -3,9 +3,9 @@
 class Model
 {
     private string $host = "localhost";
-    private string $db_name = "library";
+    private string $db_name = "library_oop";
     private string $username = "root";
-    private string $password = "JanganLupa321!";
+    private string $password = "";
 
     protected function connect()
     {

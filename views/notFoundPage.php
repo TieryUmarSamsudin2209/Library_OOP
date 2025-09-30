@@ -8,7 +8,7 @@
 </head>
 
 <body>
-    <h1>Halaman tidak ditemukan</h1>
+    <h1>Halaman tidak ditemukan, ERROR 404</h1>
 </body>
 
 </html>

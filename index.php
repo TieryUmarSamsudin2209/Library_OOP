@@ -15,7 +15,15 @@ if ($server == "/book") {
 }
 
 if ($server == "/auth") {
-    return AuthController::index();
+    $method = $_SERVER["REQUEST_METHOD"];
+    if($method == "GET"){
+        return AuthController::index();
+    }
+    return AuthController::store();
+}
+
+if ($server == "/dashboard") {
+    return HomeController::home();
 }
 
 return require "views/notFoundPage.php";
